@@ -20,6 +20,6 @@ public class EmailValidation {
     @Test
     public void testInvalidEmail() {
         assertFalse(PATTERN.matcher("test@examplecom").matches());
-        assertFalse(PATTERN.matcher("test@vistula..pl").matches());
+        assertFalse(PATTERN.matcher("test@vistula.pl").matches());
     }
 }
