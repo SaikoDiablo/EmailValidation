@@ -12,13 +12,13 @@ public class EmailValidation {
     private static final Pattern PATTERN = Pattern.compile(EMAIL_REGEX);
 
     @Test
-    public void testValidEmailAddresses() {
+    public void testValidEmail() {
         assertTrue(PATTERN.matcher("test@example.com").matches());
         assertTrue(PATTERN.matcher("test@stu.vistula.edu.pl").matches());
     }
 
     @Test
-    public void testInvalidEmailAddresses() {
+    public void testInvalidEmail() {
         assertFalse(PATTERN.matcher("test@examplecom").matches());
         assertFalse(PATTERN.matcher("test@vistula..pl").matches());
     }
